@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blossom Memory"
+  short_description: "Build soft-focus Japanese youth-memory images and films"
+  default_prompt: "Use $blossom-memory to turn my scene into a restrained Japanese youth-memory image and video shot plan."
